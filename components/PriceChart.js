@@ -62,7 +62,7 @@ export default function PriceChart({ productId }) {
           <YAxis tick={{ fontSize: 12 }} stroke="#9ca3af" />
           <Tooltip
             contentStyle={{
-              backgroundColor: "white",
+              backgroundColor: "Blue",
               border: "1px solid #e5e7eb",
               borderRadius: "6px",
             }}
